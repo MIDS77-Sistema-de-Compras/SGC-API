@@ -11,6 +11,7 @@ import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import java.util.List;
+import net.centroweg.gerenciamentocompras.modules.request.domain.entity.Status;
 
 /**
  * Controlador REST responsável pelos endpoints de gerenciamento de {@link Status}.

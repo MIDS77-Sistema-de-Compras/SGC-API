@@ -6,6 +6,7 @@ import net.centroweg.gerenciamentocompras.modules.user.domain.exception.UserAlre
 import net.centroweg.gerenciamentocompras.modules.user.infrastructure.persistence.UserRepository;
 import net.centroweg.gerenciamentocompras.modules.user.presentation.dto.request.CreateUser;
 import org.springframework.stereotype.Component;
+import net.centroweg.gerenciamentocompras.modules.user.domain.entity.User;
 
 /**
  * Componente responsável pela validação de unicidade dos dados de um {@link User}.
